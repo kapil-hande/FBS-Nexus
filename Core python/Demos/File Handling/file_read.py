@@ -1,0 +1,5 @@
+f=open("D:\FBS\Core python\Demos\File Handling\demo.txt","r")
+data=f.read()
+print("Data read from file:")
+print(data)
+f.close()

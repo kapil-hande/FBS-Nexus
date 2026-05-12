@@ -1,0 +1,6 @@
+f=open("D:\FBS\Core python\Demos\File Handling\demo.txt","w")
+f.write("This is my first file handling program in python.\n")
+f.write("I am learning python file handling.\n")
+f.write("I am enjoying it.\n")
+print("Data written to file successfully.")
+f.close()
