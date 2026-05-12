@@ -1,0 +1,56 @@
+pass keyword:
+
+what ?
+=> empty statement it means nothing 
+
+why ?
+=> placehoder / to niglect the exepected indentation errors
+
+how ?
+=> if true:
+    pass
+
+--------------------------------------------------------------------------------------------
+break keyword:
+
+what ?
+=> iterminate the block of code immediately 
+
+why ?
+=> when condition is satisfy and we dont want to iterate the loop then we use.
+
+how ?
+=> for i in range (5):
+    if i == 3:
+    break 
+    print(i)
+
+---------------------------------------------------------------------------------------------
+continue keyword:
+
+what ?
+=> skip the current iteration
+
+why ?
+=> when we want to skip specific value and continue with loop.
+
+how ?
+=> for i in range (3):
+    if i == 2:
+    continue
+    print(i)
+
+----------------------------------------------------------------------------------------------
+else (loop)
+
+what ?
+=> else block will be executed when sucessfully for loop executed 
+
+why ?
+=> to show completion
+
+how ?
+=> for i in range (3):
+    print(i)
+else:
+    print("else block execute")

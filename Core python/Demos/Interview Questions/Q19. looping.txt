@@ -1,0 +1,9 @@
+what ?
+=> repeating code 
+
+why >
+=> to avoid writing code again and again
+
+how ?
+=> using for , while 
+

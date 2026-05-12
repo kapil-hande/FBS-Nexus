@@ -1,0 +1,3 @@
+ALTER TABLE MEMBER
+ADD CONSTRAINT chk_books
+CHECK (Max_Books_Allowed < 100);

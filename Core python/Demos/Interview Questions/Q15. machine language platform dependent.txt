@@ -1,0 +1,9 @@
+what ?
+=> machine language depends on system.
+
+why ?
+=> different hardware = different instructions.
+
+how ?
+=> binary instructions vary per CPU.
+

@@ -1,0 +1,5 @@
+INSERT INTO MEMBER 
+VALUES(1,'Richa Sharma','Pune','2005-12-10','Lifetime',25000,5,50);
+
+INSERT INTO MEMBER
+VALUES(2,'Garima Sen','Pune',CURDATE(),'Annual',1000,3,NULL);

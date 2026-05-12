@@ -1,0 +1,9 @@
+CREATE TABLE ISSUE(
+Lib_Issue_Id INT PRIMARY KEY,
+Book_No INT,
+Member_Id INT,
+Issue_Date DATE,
+Return_Date DATE,
+FOREIGN KEY(Book_No) REFERENCES BOOKS(Book_No),
+FOREIGN KEY(Member_Id) REFERENCES MEMBER(Member_Id)
+);

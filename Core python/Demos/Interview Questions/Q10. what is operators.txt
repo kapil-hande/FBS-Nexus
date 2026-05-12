@@ -1,0 +1,16 @@
+what ?
+=> operators are nothing but symbols that is used to perform a mathematical operations.
+
+why ?
+=> to manipulation data.
+
+how ?
+=>  . arithmetic : + , - , * , / , % , ** 
+    . relational : ==, != , >, <, >=, <= 
+    . logical : and , or , not 
+    . membership operator : in, not in
+    . identity operator : is , not is 
+    . bitwise operator : & , | , !
+    . assignment operator : += , -=, *=, /=, %=
+
+    

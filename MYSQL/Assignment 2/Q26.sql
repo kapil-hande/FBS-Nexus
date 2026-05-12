@@ -1,0 +1,3 @@
+DELETE FROM ISSUE
+WHERE Member_Id=1
+AND Issue_Date < '2006-12-10';

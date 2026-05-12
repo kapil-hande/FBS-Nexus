@@ -1,0 +1,14 @@
+what ?
+=> process of setting up python 
+
+why ?
+=> to run python programs
+
+how ?
+=>  1. download from python.org
+    2. install 
+    3. add to path 
+    4. check:
+    python --version
+
+    

@@ -1,0 +1,12 @@
+what ?
+=> python is a popular programming language.
+
+why ?
+=>  . easy syntax
+    . less code 
+    . huge libraries 
+    . used in AI , Data science , web developement
+
+how ?
+=> you can build application using frame works like Django, Flask, etc...
+

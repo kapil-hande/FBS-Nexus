@@ -1,0 +1,12 @@
+what ?
+=> special characteristics of python 
+
+why ?
+=> makes developement faster and easier
+
+how ?
+=>  . interpreted-> no compilation 
+    . platform independent-> run anywhere 
+    . dnyamic typing -> no need to declare type
+
+    

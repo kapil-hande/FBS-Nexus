@@ -1,0 +1,10 @@
+what ?
+=> two types of loop in python 
+
+why ?
+=> used based on requirement.
+
+how ?
+=>  . while loop            for loop 
+    1> condition based      sequence based 
+    2> unknown interations  known interations

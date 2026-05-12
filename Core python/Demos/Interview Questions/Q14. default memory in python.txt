@@ -1,0 +1,8 @@
+what ?
+=> heap memory 
+
+why ?
+=> stores all objects 
+
+how ?
+=> managed internally by python 

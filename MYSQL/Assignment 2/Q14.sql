@@ -1,0 +1,7 @@
+ALTER TABLE MEMBER
+ADD CONSTRAINT chk_maxbooks
+CHECK (Max_Books_Allowed < 100);
+
+ALTER TABLE MEMBER
+ADD CONSTRAINT chk_penalty
+CHECK (Penalty_Amount <= 1000);

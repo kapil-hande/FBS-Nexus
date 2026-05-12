@@ -1,0 +1,3 @@
+UPDATE ISSUE
+SET Return_Date = DATE_ADD(Issue_Date, INTERVAL 15 DAY)
+WHERE Lib_Issue_Id IN (7004,7005);

@@ -1,0 +1,182 @@
+Q1. what ?
+=> function is a block of code that is used to perform specific task.
+
+why ?
+=> code reuse, cleaner program 
+
+how ?
+=> using def 
+
+Ex. 
+    def add (a,b)
+    return a + b
+
+---------------------------------------------------------------------------------------
+Q2. types:
+    . built-in function -> (print(), input(), type()) 
+    . user-defined -> demo(), add(), dummy()
+    . Lambda 
+    . recursion 
+----------------------------------------------------------------------------------------
+Q3. Parameter / argumenets 
+what ?
+=>  Parameter -> variable in function
+    Argumenet -> value passed 
+
+why ?
+=> to pass data into function
+
+how ?
+=> def add(a): # Parameter
+    print(a)
+
+add(5) # Argument 
+
+-----------------------------------------------------------------------------------------
+Q4. positional Parameter
+what ?
+=> Arguments passed in order manner 
+
+why ?
+=> default way of passing values
+
+how ?
+=> def add(a,b) # Parameter
+    print(a + b)
+
+add(2,3) # function calling 
+-------------------------------------------------------------------------------------------
+Q5. formal vs actual Parameter
+
+what ?
+=> formal -> in function
+   actual -> in function call 
+
+why ?
+=> to differentiate definition and call 
+
+how ?
+=> def show(x): # formal 
+    print(x)
+show(10) # actual     
+
+----------------------------------------------------------------------------------------------
+Q6. default Parameter
+what ?
+=> Parameter with default value 
+    if we dont pass any value then it will take deafult set value suppose we pass value to arguments then it will take passed value 
+why ?
+=> to make Parameter optional
+
+how ?
+=> def greet(name="user"):
+    print("hello",name)
+
+greet() # function call 
+
+------------------------------------------------------------------------------------------------
+Q7. keyword arguments
+what ?
+=> assiging value to Parameter in function call and function definition should be same 
+
+why ?
+=> to neglect positional Parameter concept , imporves readability 
+
+flow from rigth to left 
+
+how ?
+=> def add(a,b):
+    print(a + b)
+add(b=2, a=3)
+------------------------------------------------------------------------------------------------
+Q8. variable length Arguments
+what ?
+=> accept multiple values (*args)
+
+why ?
+=> when number of inputs unknown / when we dont know the how many values pass into the our function Parameter.
+
+how ?
+=> def add(*num):
+print(sum(num))
+
+--------------------------------------------------------------------------------------------------
+Q9. keyword variable length Argument
+what ?
+=> accept key-value pairs(**args) to pass multiple values with attribute name (to understand the meaning of value)
+
+
+why ?
+=> to avoid the positional Parameter concept / flexible input
+
+how ?
+=> def show(**data)
+    print(data)
+---------------------------------------------------------------------------------------------------
+Q10. Recursive function
+what ?
+=> recursive function calls itself again and again until condition become satisfied.
+
+why ?
+=> used to solve complex problems easily 
+
+how ?
+=> def fact(n):
+    if n==1:
+    return 1
+    return n * fact(n-1)
+-----------------------------------------------------------------------------------------------------
+Q11. lambda function
+what ?
+=> lambda function is nothing but anonymous function(one line) no need to write function name 
+
+why ?
+=> short and quick functions.
+
+how ?
+=> add = lambda a,b : a + b
+------------------------------------------------------------------------------------------------------
+Q12. map function
+what ?
+=> applies function to all elements
+
+why ?
+=> avoid loop
+
+how ?
+=> nums=[1,2,3]
+res = list(map(lambda x : x*2, nums))
+-------------------------------------------------------------------------------------------------------
+Q13. filter function
+what ?
+=> => filters elements based on condition.
+
+why ?
+=> select required data.
+
+how ?
+=> nums = [1,2,3,4]
+    res = list(filter(lambda x: x%2==0,nums))
+
+-------------------------------------------------------------------------------------------------------
+Q14. reduce function
+what ?
+=> reduces list to single value 
+
+why ?
+=> perform cumulative operation.
+
+how ?
+=> from functools import reduce 
+res = reduce (lambda a,b: a+b, [1,2,3])
+
+---------------------------------------------------------------------------------------------------------
+Q15. difference : lambda / map / filter / reduce
+
+    function        use 
+    --------        ------
+    lambda    ->     small function
+    map       ->     apply function
+    filter    ->     select data
+    reduce    ->     single result
+

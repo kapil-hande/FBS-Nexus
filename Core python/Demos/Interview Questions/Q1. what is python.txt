@@ -1,0 +1,12 @@
+what ?
+=> python is a high level , interpreted object oriented programming language.
+
+why ?
+=> used because it is used to learn ,reduces coding effort , and is widely used in industries.
+
+how ?
+=> python code is executed line by line using an interpreted.
+
+Ex. 
+    print("Hello World")
+    

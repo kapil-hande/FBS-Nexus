@@ -1,0 +1,13 @@
+what ?
+=> loop that runs until condition is false.
+
+why ?
+=> used when iterations are unknown.
+
+how ?
+=>  i = 1
+    while i<=5:
+    print(i)
+    i+= 1
+
+    

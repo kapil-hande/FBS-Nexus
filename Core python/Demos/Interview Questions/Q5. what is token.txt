@@ -1,0 +1,14 @@
+what ?
+=> smallest unit in a python program 
+
+why ?
+=> used by interpreted to understand code 
+
+how ?
+=> types 
+    . keywords(if)
+    . indentifiers(x)
+    . literals(10)
+    . operators(+)
+
+    

@@ -1,0 +1,12 @@
+what ?
+=> different forms of decision making 
+
+why ?
+=> to handle multiple conditions.
+
+how ?
+=>  . if statement : there is a one statement and one condition if the condition is true then if block will be execute otherwise skip.
+    . else statement : there is a two statement and one condition if the condition is true then if block will be executed otherwise else block will be execute.
+    . elif-ladder : there will be multiple condition and multiple statement based on conditions it will be execute.
+    . nested if : if inside another if is called nested if -> next condition depends on previous condition.
+    

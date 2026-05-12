@@ -1,0 +1,12 @@
+what ?
+=> decision making statements 
+
+why ?
+=>  . to control prgram flow 
+    . different situation different code will be executed
+    . to check valid information
+    . based on the code will be executed
+
+how ?
+=> using if , else . else if-ladder, nested if ,
+

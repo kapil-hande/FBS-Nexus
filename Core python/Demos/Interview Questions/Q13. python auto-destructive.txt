@@ -1,0 +1,9 @@
+what ?
+=> python automatically deletes objects 
+
+why ?
+=> to manage memory efficiently.
+
+how ?
+=> using reference counting + garbage collection.
+

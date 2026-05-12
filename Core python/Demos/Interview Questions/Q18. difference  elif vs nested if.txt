@@ -1,0 +1,11 @@
+what ?
+=> two ways of checking conditions.
+
+why ?
+=> used based on requirement.
+
+how ?
+=>    elif ladder               nested if 
+    1> multiple conditions   condition inside condition
+    2> cleaner               complex 
+    

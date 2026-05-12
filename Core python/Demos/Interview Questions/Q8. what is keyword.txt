@@ -1,0 +1,13 @@
+what ?
+=> keywords are reserved words in python 
+
+why ?
+=> they have special meaning in programming
+
+how ?
+=> cannot be used as variable name.
+
+Ex.
+    if , else , while 
+
+    

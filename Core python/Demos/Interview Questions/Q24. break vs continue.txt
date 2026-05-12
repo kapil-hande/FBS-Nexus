@@ -1,0 +1,4 @@
+break                            continue
+stops loop immediately           skips no. of iterations 
+exits loop                       continues with next iterations
+

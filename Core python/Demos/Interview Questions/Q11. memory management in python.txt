@@ -1,0 +1,8 @@
+what ?
+=> handling of memory automatically.
+
+why ?
+=> to reduce programmer effort.
+
+how ?
+=> using python memory manager + garbage collector.

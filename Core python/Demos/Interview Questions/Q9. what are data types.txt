@@ -1,0 +1,12 @@
+what ?
+=> data type is a type it defines a what kind of data we can store in a variable 
+
+why ?
+=> to define nature of data 
+
+how ?
+=> int , float, str , list , dict
+
+Ex. 
+    x=10  # int 
+    name = "kapil" # string

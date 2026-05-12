@@ -1,0 +1,12 @@
+what ?
+=> rules for naming variables 
+
+why ?
+=> to avoid syntax errors
+
+how ?
+=>  . start with letter or _
+    . no spaces
+    . case-sensitive 
+
+    

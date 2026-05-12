@@ -1,0 +1,8 @@
+what ?
+=> process of deleting unused memory 
+
+why ?
+=> to free space 
+
+how ?
+=> python automatically removes unused objects.

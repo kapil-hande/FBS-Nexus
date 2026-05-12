@@ -1,0 +1,9 @@
+what ?
+=> loop that runs until condition is false 
+
+why ?
+=> used when iterations are known
+
+how ?
+=> for i in range(1,11):
+    print(i)

@@ -1,0 +1,29 @@
+# function define
+#syntax:-
+        # def functionName(parameter):
+        # block of code   // function body
+
+ #functionName()    #function calling
+
+----------------------------------------------------------------------------
+### types of function
+#1. Inbuilt function : input() print() id , int , type()
+
+#2. user defined function
+        #1. function
+        #2. recursive 
+        #3. lambda function
+
+------------------------------------------------------------------------------
+### types of input and output
+#1. without passing parameter (without input)
+    # without returning value (without output)
+
+#2. with passing parameter (with input)
+    # without returning value (without output)
+
+### types of arguments
+-----------------------
+#1. posional arguments : the number of parameter and number of arguments should be maintain.
+
+

@@ -1,0 +1,2 @@
+DELETE FROM BOOKS
+WHERE Category NOT IN ('Database','RDBMS');

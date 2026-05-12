@@ -1,0 +1,12 @@
+what ?
+=> variable is a name of the memory location 
+
+why ?
+=> to store and manipulation data 
+
+how ?
+=> assign value using =
+
+ex. 
+    x = 5
+    
