@@ -1,0 +1,1 @@
+select concat(first_name,"",last_name) as employee_name , salary from employees where salary < 1500 or salary >10000;

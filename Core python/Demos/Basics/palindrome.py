@@ -6,7 +6,7 @@ while(num>0):
   reverse=reverse * 10 + digit
   num=num // 10
 
-  if original == num:
-    print("palindrome Number ")
-  else:
-    print("Not a palindrome Number ") 
+if original == reverse:
+  print("palindrome Number ")
+else:
+  print("Not a palindrome Number ") 

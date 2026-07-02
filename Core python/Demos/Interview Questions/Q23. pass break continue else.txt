@@ -4,7 +4,7 @@ what ?
 => empty statement it means nothing 
 
 why ?
-=> placehoder / to niglect the exepected indentation errors
+=> placeholder / to neglect the expected indentation errors
 
 how ?
 => if true:
@@ -14,10 +14,10 @@ how ?
 break keyword:
 
 what ?
-=> iterminate the block of code immediately 
+=> terminate the block of code immediately 
 
 why ?
-=> when condition is satisfy and we dont want to iterate the loop then we use.
+=> when condition is satisfy and we don't want to iterate the loop then we use.
 
 how ?
 => for i in range (5):
@@ -44,7 +44,7 @@ how ?
 else (loop)
 
 what ?
-=> else block will be executed when sucessfully for loop executed 
+=> else block will be executed when successfully for loop executed 
 
 why ?
 => to show completion

@@ -1,0 +1,1 @@
+select count(distinct job_id) as total_job_roles from employees;

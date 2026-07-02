@@ -1,0 +1,10 @@
+file = open ("data.txt","a+")
+file.write("welcome to the pune city.")
+file.seek(0)
+print("data will be appending in last line.")
+
+file = open("data.txt","a+")
+data = file.read()
+file.tell()
+print(data)
+file.close()

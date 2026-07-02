@@ -1,0 +1,1 @@
+select concat(first_name,"",last_name) as employee_name , salary from employees where department_id in(30,100) and salary not between 10000 and 15000;

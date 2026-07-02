@@ -8,6 +8,7 @@ class Emp(ABC):
     @abstractmethod
     def clasal(self):
         # print("merepass paisa nahi hai")  
+        pass
 
 class teacher(Emp):
     def __init__(self, id, name, sal):
@@ -16,5 +17,5 @@ class teacher(Emp):
     def clasal(self):
         return super().clasal()    
 
-e1 = Emp(1, "kapil",121)    
-e1.clasal():
+e1 = teacher(1, "kapil",121)    
+print(e1.clasal())

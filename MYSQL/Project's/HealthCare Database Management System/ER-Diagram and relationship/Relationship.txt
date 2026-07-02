@@ -1,0 +1,9 @@
+| Parent Table | Child Table       | Relationship | Description                                        |
+| ------------ | ----------------- | ------------ | -------------------------------------------------- |
+| Patient      | Medical_History   | 1 : M        | One patient can have many medical history records. |
+| Patient      | Encounter         | 1 : M        | One patient can have many hospital visits.         |
+| Doctor       | Encounter         | 1 : M        | One doctor can treat many patients.                |
+| Patient      | Diagnostic_Test   | 1 : M        | One patient can have many tests.                   |
+| Patient      | Prescription      | 1 : M        | One patient can receive many prescriptions.        |
+| Doctor       | Prescription      | 1 : M        | One doctor can prescribe many medicines.           |
+| Patient      | Procedure_Surgery | 1 : M        | One patient can undergo many procedures/surgeries. |

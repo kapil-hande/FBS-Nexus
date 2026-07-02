@@ -1,0 +1,1 @@
+select avg(salary) as "average salary", count(*) as "total employees" from employees;

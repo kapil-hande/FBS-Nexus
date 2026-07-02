@@ -1,0 +1,90 @@
+ER-Diagram -> Airline Reservation System
+
++----------------+            +----------------+
+|    AIRPORT     |1         M |     FLIGHT     |
++----------------+------------+----------------+
+| Airport_ID (PK)|            | Flight_ID (PK) |
+| Name           |            | Flight_No      |
+| City           |            | Departure_Time |
+| Country        |            | Arrival_Time   |
++----------------+            | Airport_ID (FK)|
+                              | Aircraft_ID(FK)|
+                              +----------------+
+                                       |
+                                       | M
+                                       |
+                                       |1
+                              +----------------+
+                              |    AIRCRAFT    |
+                              +----------------+
+                              | Aircraft_ID(PK)|
+                              | Model          |
+                              | Capacity       |
+                              | Manufacturer   |
+                              +----------------+
+
+                                       |
+                                       |1
+                                       |
+                                       |M
+                              +----------------+
+                              |      FARE      |
+                              +----------------+
+                              | Fare_ID (PK)   |
+                              | Flight_ID (FK) |
+                              | Class_Type     |
+                              | Amount         |
+                              +----------------+
+
+
++----------------+1         M +----------------+ M         1 +----------------+
+|   PASSENGER    |------------|    BOOKING     |------------|      FLIGHT     |
++----------------+            +----------------+            +----------------+
+| Passenger_IDPK |            | Booking_ID (PK)|
+| Name           |            | Booking_Date   |
+| Email          |            | Seat_No        |
+| Phone          |            | Status         |
++----------------+            | Passenger_IDFK |
+                              | Flight_ID (FK) |
+                              +----------------+
+                                      |
+                                      |1
+                                      |
+                                      |M
+                              +----------------+
+                              |    PAYMENT     |
+                              +----------------+
+                              | Payment_ID(PK) |
+                              | Booking_ID(FK) |
+                              | Amount         |
+                              | Payment_Mode   |
+                              | Payment_Date   |
+                              +----------------+
+
+
++----------------+ M        M +----------------+
+|      CREW      |------------|   FLIGHT_CREW  |
++----------------+            +----------------+
+| Crew_ID (PK)   |            | Crew_ID (FK)   |
+| Name           |            | Flight_ID (FK) |
+| Role           |            | Duty           |
+| Phone          |            +----------------+
++----------------+                    |
+                                      | M
+                                      |
+                                      |1
+                              +----------------+
+                              |     FLIGHT     |
+                              +----------------+
+
+
++----------------+1         M +----------------+ M         1 +----------------+
+|   PASSENGER    |------------|   ITINERARY    |------------|     FLIGHT      |
++----------------+            +----------------+            +----------------+
+| Passenger_IDPK |            | Itinerary_IDPK |
++----------------+            | Passenger_IDFK |
+                              | Flight_ID (FK) |
+                              | Journey_Date   |
+                              | Source         |
+                              | Destination    |
+                              +----------------+

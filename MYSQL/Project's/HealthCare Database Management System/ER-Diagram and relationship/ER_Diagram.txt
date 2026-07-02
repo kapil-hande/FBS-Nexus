@@ -1,0 +1,49 @@
+ER-Diagram :-> Healthcare Management System
+
++-------------+         +------------------+
+|   PATIENT   |---------<| MEDICAL_HISTORY |
++-------------+ 1      M +------------------+
+| Patient_ID(PK) |       | History_ID (PK) |
+| First_Name     |       | Patient_ID (FK) |
+| Last_Name      |       | Diagnosis       |
+| DOB            |       | Allergy         |
+| Gender         |       | Medication      |
+| Phone          |       | Previous_Treat. |
+| Address        |       +------------------+
+| Insurance_No   |
++-------------+
+      |
+      |1
+      |                     +-----------+
+      +--------------------<| ENCOUNTER | >----------------+
+      |                  M  +-----------+                  |
+      |                     | Encounter_ID(PK)             |
+      |                     | Patient_ID(FK)              |
+      |                     | Doctor_ID(FK)               |
+      |                     | Appointment_Date           |
+      |                     | Admission_Date             |
+      |                     | Discharge_Date             |
+      |                     +-----------+                |
+      |                                                  |
+      |                                                  |
+      |                                                  |1
+      |                                                  |
+      |                                                  |
+      |                                             +----------+
+      |                                             | DOCTOR   |
+      |                                             +----------+
+      |                                             |Doctor_ID(PK)|
+      |                                             |Doctor_Name  |
+      |                                             |Specialization|
+      |                                             |Phone        |
+      |                                             |Email        |
+      |                                             +----------+
+      |
+      +--------------------< DIAGNOSTIC_TEST
+      |                     (1:M)
+      |
+      +--------------------< PRESCRIPTION
+      |                     (1:M)
+      |
+      +--------------------< PROCEDURE_SURGERY
+                            (1:M)

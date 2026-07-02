@@ -1,6 +1,10 @@
-x=100
-def demo(x):
-    
-    print(f"value of x is: {x}")
+str = "welcome to python programming"
+char = input("Enter the character of string.")
 
-demo(1200)    
+for i in range(len(str)):
+    if str[i] == char:
+        print("The character is found at index", i)
+        break
+       
+    else:
+        print("The character is not found in the string.")

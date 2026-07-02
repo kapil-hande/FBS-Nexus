@@ -1,0 +1,1 @@
+select * from employees where upper(last_name) in ("black","scott","king","ford");

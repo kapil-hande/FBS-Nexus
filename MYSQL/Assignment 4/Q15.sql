@@ -1,0 +1,1 @@
+select concat(first_name,"",lastname) as employee_name ,hire_date from employees where year(hiredate) = 1987;

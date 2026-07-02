@@ -1,0 +1,12 @@
+| Relationship          | Cardinality | Description                                                                     |
+| --------------------- | ----------- | ------------------------------------------------------------------------------- |
+| Airport → Flight      | 1 : M       | One airport can have many departing flights.                                    |
+| Aircraft → Flight     | 1 : M       | One aircraft can be assigned to many flights.                                   |
+| Passenger → Booking   | 1 : M       | One passenger can make multiple bookings.                                       |
+| Flight → Booking      | 1 : M       | One flight can have many bookings.                                              |
+| Booking → Payment     | 1 : 1       | Each booking has one payment record.                                            |
+| Flight → Fare         | 1 : M       | One flight can have multiple fare classes.                                      |
+| Flight → Crew         | M : M       | One flight has many crew members and one crew member can serve on many flights. |
+| Passenger → Itinerary | 1 : M       | One passenger can have multiple itineraries.                                    |
+| Flight → Itinerary    | 1 : M       | One flight can belong to many itineraries.                                      |
+

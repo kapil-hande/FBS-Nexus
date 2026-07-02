@@ -3,7 +3,7 @@ class Dancer:
         self.dance_type = dance_type
 
     def display(self):
-        print("Display Method of dancer.")    
+        print(f"Display Method of dancer: {self.dance_type}")    
 
-# d1 = dancer('Calssical')
-# d1.display()
+d1 = Dancer('Classical')
+d1.display()

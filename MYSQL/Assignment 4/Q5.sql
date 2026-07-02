@@ -1,0 +1,1 @@
+select employee_id, concat(first_name,"",last_name) as employees_name , salary from employees order by salary asc;

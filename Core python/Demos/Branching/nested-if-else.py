@@ -6,7 +6,7 @@ if (gender.lower() in ["f,F,Female,FEMALE,"]):
     else:
        print("jake padhai karo saadi ka mat socho..!")
 else:
-    if(age>21):
+    if(age>=21):
      print("you are eligible for marriage ")
     else:
       print("padhai kar le bhai saadi ka mat soch abhi..!")

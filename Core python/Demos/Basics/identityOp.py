@@ -17,3 +17,6 @@ print(id(f"z address {z}"))
 print(id(f"list 1 address {li1}"))
 print(id(f"list 2 address {li2}"))
 print(id(f"li1{[0]}"))
+
+
+
