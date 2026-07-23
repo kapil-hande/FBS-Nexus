@@ -1,0 +1,10 @@
+FrameWork ?
+set of classes and designed for specific purpose.
+
+Flask FrameWork ?
+set of classes and methods designed for supporting development of web application.
+
+client -> HTML,CSS,JAVASCRIPT 
+server -> python, FalskFrame MySql HTML 
+o/p -> HTML,CSS,JAVASCRIPT.
+
