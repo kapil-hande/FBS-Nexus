@@ -1,0 +1,42 @@
+FrameWork ?
+set of classes and designed for specific purpose.
+
+Flask FrameWork ?
+set of classes and methods designed for supporting development of web application.
+
+client -> HTML,CSS,JAVASCRIPT 
+server -> python, FalskFrame MySql HTML 
+o/p -> HTML,CSS,JAVASCRIPT.
+
+GET – Retrieve data from the server.
+POST – Send data to the server.
+
+HTTP -> Hyper Text Transfer protocol 
+
+HTTP -> http is a stateless protocol. Bydefault it does not maintain the user information. so we need to maintain the user information programatically across multiple request. this is known as statemanagement
+
+Client-Side                                                      Server-Side
+-----------------------------------------------------------------------------------------------------
+Limitations:                                                      advantages
+-------------                                                   ----------------
+a. Security                                                       a. Security
+b. Traffic over the change                                        b. No traffic 
+c. Size limit (sometimes)                                         c. No size limit
+d. Not reliable                                                   d. Reliable 
+
+advantages:                                                     Disadvantage:
+No load on server                                               Too much load on server
+
+Client-Side :
+a. Hidden Field
+b. Querystring
+c. Cookies 
+
+Server-Side :
+a. Session 
+b. Database 
+
+
+
+
+

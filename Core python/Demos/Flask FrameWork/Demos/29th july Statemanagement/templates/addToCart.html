@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <center>
+      
+    <form method="post">
+<table border="1">
+    <tr><td>Select a Product</td>
+    <td>
+        <select name="pname">
+            <option>Head Phone</option>
+            <option>Tablet</option>
+            <option>Book</option>
+           <option>Game</option>
+           <option>Head Phone</option>
+           <option>Laoptop Charger</option>
+        </select>
+    </td></tr>
+  
+    <td>
+     <tr><td><input type="hidden" name="data" value="{{data}}"/> </td>
+    <td><input type="submit" value="Add to Cart"/></td></tr>
+</table>
+    </form>
+    <hr>
+    {{data}}
+    </center>
+</body>
+</html>
+

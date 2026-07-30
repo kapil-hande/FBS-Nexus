@@ -1,0 +1,14 @@
+id,name,salary,age,gender,city,joining_date,email,dept_id
+1,Sanika,29000.00,23,F,Sangali,2026-01-01,Sanika@flipkart.com,1
+2,Pratik,30000.00,24,M,Pune,2025-01-01,Pratik@google.com,3
+3,Harshal,28000.00,25,M,Pune,2025-03-01,Harshal@google.com,2
+4,Snehal,34000.00,25,F,Kolhapur,2026-01-05,Snehal@flipkart.com,4
+5,Amit,32000.00,26,M,Pune,2024-07-15,Amit@amazon.com,2
+6,Priya,31000.00,26,F,Mumbai,2025-02-10,Priya@tcs.com,3
+7,Rohit,27000.00,23,M,Nagpur,2025-06-20,Rohit@infosys.com,1
+8,Neha,35000.00,27,F,Pune,2024-11-05,Neha@wipro.com,4
+9,Karan,33000.00,28,M,Bangalore,2023-09-18,Karan@google.com,2
+10,Pooja,29000.00,24,F,Kolhapur,2025-03-25,Pooja@amazon.com,3
+11,Aditya,36000.00,29,M,Hyderabad,2022-12-01,Aditya@microsoft.com,4
+12,Meera,3000.00,25,F,Pune,2025-01-12,Meera@tcs.com,1
+13,Mohini,31000.00,NULL,F,Mumbai,2026-01-01,NULL,1
